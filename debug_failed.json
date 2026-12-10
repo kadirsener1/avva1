@@ -133,6 +133,13 @@
     "reason": "Geçerli stream URL bulunamadı"
   },
   {
+    "name": "usabc",
+    "player_url": "https://cdnlivetv.tv/api/v1/channels/player/?name=ABC&code=us&user=cdnlivetv&plan=free",
+    "image": "",
+    "group": "US",
+    "reason": "Geçerli stream URL bulunamadı"
+  },
+  {
     "name": "ptdazn1",
     "player_url": "https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%201%20PT&code=pt&user=cdnlivetv&plan=free",
     "image": "",
